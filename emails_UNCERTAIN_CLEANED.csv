@@ -1,0 +1,11 @@
+business_name,domain,website,rating,phone_number,emails,email_count,source
+Borlase & Co,borlase-co.co.uk,http://www.borlase-co.co.uk/,4.1,01326574988,jw@borlase-co.co.uk;bh@borlase-co.co.uk;jnt@borlase-co.co.uk;cm@borlase-co.co.uk;kas@borlase-co.co.uk;amh@borlase-co.co.uk;npr@borlase-co.co.uk;kls@borlase-co.co.uk;enquiries@borlase-co.co.uk,9,boolean:cleaned
+Anderton Law,andertonlaw.co.uk,https://www.andertonlaw.co.uk/locations/liverpool,3.7,01515417766,info@andertonlaw.co.uk,1,boolean:cleaned
+Claim Time Solicitors,claimtime.com,http://www.claimtime.com/,4.1,08009702727,info@claimtime.com,1,boolean:cleaned
+Kent Family Mediation Service,kentfms.co.uk,http://www.kentfms.co.uk/,3.2,01795410457,contact@kentfms.co.uk,1,boolean:cleaned
+MacDonald Hotel & Cabins,macdonaldhotel.co.uk,http://www.macdonaldhotel.co.uk/,3.7,01855831902,enquiries@macdonaldhotel.co.uk,1,boolean:cleaned
+Mayfair Venue,mayfairvenue.com,https://www.mayfairvenue.com/,3.9,02035835520,info@mayfairvenue.com,1,boolean:cleaned
+Ladyburn Business Centre,riversideinverclyde.com,http://www.riversideinverclyde.com/,4.2,07568105878,info@riversideinverclyde.com,1,boolean:cleaned
+The Garage - Leisure Complex,thegaragekilmarnock.co.uk,https://www.thegaragekilmarnock.co.uk/,4.2,01563573355,complaints@thegaragekilmarnock.co.uk;info@thegaragekilmarnock.co.uk,2,boolean:cleaned
+Victoria House Business Centre,riversideinverclyde.com,http://www.riversideinverclyde.com/,3.8,01475755080,info@riversideinverclyde.com,1,boolean:cleaned
+Arch Hotel,archhotel.co.uk,https://www.archhotel.co.uk/,3.6,02075610875,stay@archhotel.co.uk,1,boolean:cleaned
