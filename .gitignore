@@ -9,3 +9,4 @@ maps_scrape/start_time.txt
 maps_scrape/QUALIFIED_FINAL.csv
 maps_scrape/results_deduped.csv
 maps_scrape/error_indices.txt
+maps_scrape/error_indices2.txt
