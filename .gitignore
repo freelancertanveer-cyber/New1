@@ -1,3 +1,10 @@
 proposals/amazon_seller_sample_50.csv
 dm_chunks/
 dm_results/
+maps_scrape/results_raw.csv
+maps_scrape/progress.txt
+maps_scrape/*.log
+maps_scrape/queries.csv
+maps_scrape/start_time.txt
+maps_scrape/QUALIFIED_FINAL.csv
+maps_scrape/results_deduped.csv
