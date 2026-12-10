@@ -9,7 +9,7 @@ OUT_FILE = "results_raw.csv"
 PROGRESS_FILE = "progress.txt"
 MAX_PAGES_PER_QUERY = 15
 LIMIT = 20
-WORKERS = 25
+WORKERS = 20
 
 FIELDS = ["query_industry","query_keyword","query_location","query_country","query_text",
           "business_id","place_id","name","phone_number","full_address","website",
@@ -18,6 +18,11 @@ FIELDS = ["query_industry","query_keyword","query_location","query_country","que
 
 write_lock = threading.Lock()
 progress_lock = threading.Lock()
+
+session = requests.Session()
+adapter = requests.adapters.HTTPAdapter(pool_connections=WORKERS*2, pool_maxsize=WORKERS*2, max_retries=3)
+session.mount("https://", adapter)
+session.mount("http://", adapter)
 
 def load_queries():
     with open(QUERIES_FILE, newline='', encoding='utf-8') as f:
@@ -36,7 +41,7 @@ def mark_done(idx):
 
 def fetch_page(query, offset, country):
     try:
-        r = requests.get(API_URL, headers={"scraper-key": API_KEY},
+        r = session.get(API_URL, headers={"scraper-key": API_KEY},
                           params={"query": query, "limit": LIMIT, "offset": offset,
                                    "country": country, "lang": "en"},
                           timeout=30)
